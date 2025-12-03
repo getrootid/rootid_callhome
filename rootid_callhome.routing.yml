@@ -1,0 +1,7 @@
+rootid_callhome.settings_form:
+  path: '/admin/config/services/rootid-callhome'
+  defaults:
+    _title: 'rootid Call Home'
+    _form: '\Drupal\rootid_callhome\Form\AdminConfigForm'
+  requirements:
+    _permission: 'administer content'

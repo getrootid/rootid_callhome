@@ -1,0 +1,6 @@
+rootid_callhome.admin_config_form:
+  title: 'rootid Call Home Configuration'
+  route_name: rootid_callhome.settings_form
+  description: 'rootid Call Home Settings'
+  parent: system.admin_config_services
+  weight: 99

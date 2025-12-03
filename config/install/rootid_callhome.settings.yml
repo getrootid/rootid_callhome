@@ -1,0 +1,8 @@
+apiurl: "https://dev-topiarius.pantheonsite.io/jsonapi"
+apikey: ""
+website_id: ""
+website_uuid: ""
+enabled: false
+max_error_level: 2
+version_reporting: true
+include_400_errors: false

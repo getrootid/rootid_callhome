@@ -1,0 +1,5 @@
+name: "rootid Callhome"
+type: module
+description: "Send error reports, update information, and general diagnostics to rootid."
+core_version_requirement: ^8 || ^9 || ^10 || ^11
+package: "rootid"
